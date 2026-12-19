@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+bcrypt
+PyJWT
+tiktoken
+python-dotenv
+python-multipart
+pydantic
+google-generativeai
+sentence-transformers
+scikit-learn
+pyspellchecker
+SQLAlchemy
+psycopg2-binary
+easyocr
+Pillow
